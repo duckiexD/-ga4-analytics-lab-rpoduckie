@@ -52,7 +52,6 @@
   });
 })();
 
-
 const programCta = document.querySelector('#program-cta');
 if (programCta) {
   programCta.addEventListener('click', () => {
